@@ -1,0 +1,176 @@
+interface range wge1/1/1 wge2/1/1
+port link-aggregation group 25
+qu
+interface Bridge-Aggregation 25
+port access vlan 101
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/2 wge2/1/2
+port link-aggregation group 26
+qu
+interface Bridge-Aggregation 26
+port access vlan 101
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/3 wge2/1/3
+port link-aggregation group 27
+qu
+interface Bridge-Aggregation 27
+port access vlan 101
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/4 wge2/1/4
+port link-aggregation group 28
+qu
+interface Bridge-Aggregation 28
+port access vlan 101
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/5 wge2/1/5
+port link-aggregation group 29
+qu
+interface Bridge-Aggregation 29
+port access vlan 101
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/6 wge2/1/6
+port link-aggregation group 30
+qu
+interface Bridge-Aggregation 30
+port access vlan 101
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/7 wge2/1/7
+port link-aggregation group 31
+qu
+interface Bridge-Aggregation 31
+port access vlan 101
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/8 wge2/1/8
+port link-aggregation group 32
+qu
+interface Bridge-Aggregation 32
+port access vlan 101
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/12 wge2/1/12
+port link-aggregation group 12
+qu
+interface Bridge-Aggregation 12
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/13 wge2/1/13
+port link-aggregation group 13
+qu
+interface Bridge-Aggregation 13
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/14 wge2/1/14
+port link-aggregation group 14
+qu
+interface Bridge-Aggregation 14
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/15 wge2/1/15
+port link-aggregation group 15
+qu
+interface Bridge-Aggregation 15
+link-aggregation mode dynamic
+qu
+
+
+interface range wge1/1/16 wge2/1/16
+port link-aggregation group 16
+qu
+interface Bridge-Aggregation 16
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/17 wge2/1/17
+port link-aggregation group 17
+qu
+interface Bridge-Aggregation 17
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/18 wge2/1/18
+port link-aggregation group 6
+qu
+interface Bridge-Aggregation 18
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/19 wge2/1/19
+port link-aggregation group 19
+qu
+interface Bridge-Aggregation 19
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/20 wge2/1/20
+port link-aggregation group 20
+qu
+interface Bridge-Aggregation 20
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/21 wge2/1/21
+port link-aggregation group 21
+qu
+interface Bridge-Aggregation 21
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/22 wge2/1/22
+port link-aggregation group 22
+qu
+interface Bridge-Aggregation 22
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/23 wge2/1/23
+port link-aggregation group 23
+qu
+interface Bridge-Aggregation 23
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/24 wge2/1/24
+port link-aggregation group 24
+qu
+interface Bridge-Aggregation 24
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/13 wge2/1/13
+port link-aggregation group 13
+qu
+interface Bridge-Aggregation 13
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/14 wge2/1/14
+port link-aggregation group 14
+qu
+interface Bridge-Aggregation 14
+link-aggregation mode dynamic
+qu
+
+interface range wge1/1/15 wge2/1/15
+port link-aggregation group 15
+qu
+interface Bridge-Aggregation 15
+link-aggregation mode dynamic
+qu

@@ -1,0 +1,25 @@
+system-view
+undo info-center enable 
+sysname 12F&3
+local-user admin 
+password simple H3C@Password@_
+service-type ssh 
+authorization-attribute user-role network-admin 
+quit
+
+vlan 11 12 13 14 15 16
+
+interface Vlan-interface 15
+ip add 10.10.10.249 24
+ssh server  enable
+line vty 0 4
+authentication-mode scheme
+protocol inbound ssh
+user-role network-admin
+qu
+
+
+interface xge1/0/28
+port link-type trunk 
+port trunk  permit v 2 to 20
+Sa fo
